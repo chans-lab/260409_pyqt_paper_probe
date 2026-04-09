@@ -1,0 +1,11 @@
+{
+    // 프로젝트 기본 인터프리터: .venv 폴더 경로로 지정
+    // 실행파일까지 안 써도 VS Code가 OS에 맞게 자동 탐색함
+    // Windows: .venv/Scripts/python.exe, Linux: .venv/bin/python
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+
+    // Python 프로젝트 줄바꿈 LF 통일
+    // Git 설치 시 "commit Unix-style" 선택한 것과 일치
+    // 임베디드 프로젝트와 분리하기 위해 전역이 아닌 여기에 배치
+    "files.eol": "\n"
+}

@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "PyQt App", // 디버그 드롭다운에 표시되는 이름
+            "type": "debugpy", // Python 디버거
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py", // 실행할 파일
+            "console": "integratedTerminal",
+            "justMyCode": true, // Qt 내부 코드로 안 빠짐
+            "env": {
+                "QT_DEBUG_PLUGINS": "1" // Qt DLL 로드 실패 시 원인 출력
+            }
+        }
+    ]
+}
